@@ -48,6 +48,7 @@ ENTRY_LINE = (
 )
 
 MAX_CHARS = 200
+MIN_CHARS = 1
 
 
 # ---------------------------------------------------------------------------
@@ -56,7 +57,7 @@ MAX_CHARS = 200
 
 
 def check_not_empty(text: str) -> None:
-    if len(text) == 0:
+    if len(text) < MIN_CHARS:
         raise ValueError("gate: entry text is empty")
 
 
